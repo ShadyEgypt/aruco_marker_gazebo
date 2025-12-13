@@ -1,0 +1,3 @@
+aruco_dict: 5X5_250
+cube_id: 2
+tile_size_px: .125
